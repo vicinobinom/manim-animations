@@ -10,6 +10,7 @@ Animations made with [Manim Community](https://www.manim.community/).
 | `common/` | Code and styles shared by more than one project |
 | `commands/` | Scripts and rendering guide |
 | `fonts/` | Font files (`.ttf`, `.otf`) |
+| `.claude/skills/` | Claude Code skills for Manim, Motion Canvas and Remotion |
 
 ## Installation
 
@@ -35,6 +36,13 @@ cp -r projects/_template projects/project-name
 | Project | Description |
 | --- | --- |
 | [`_template`](projects/_template) | Starting point for new projects |
+
+## Third-party content
+
+`.claude/skills/remotion-best-practices/` is copied from
+[remotion-dev/skills](https://github.com/remotion-dev/skills) (commit `f5a5c35`).
+Remotion has its own [license](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md):
+larger companies need a paid license.
 
 ## Before pushing files
 
