@@ -11,7 +11,7 @@ done
 
 rm -rf media/tests media/_template
 manim -ql -a --media_dir media/tests tests/scenes.py
-./commands/render.sh _template
+./commands/render.sh _template l
 
 for video in \
   media/tests/videos/scenes/480p15/ShapesAndText.mp4 \
