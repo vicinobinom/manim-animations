@@ -9,17 +9,26 @@ Animations made with [Manim Community](https://www.manim.community/).
 | `projects/` | One folder per animation |
 | `common/` | Code and styles shared by more than one project |
 | `commands/` | Scripts and rendering guide |
+| `tests/` | Scenes that check Manim and LaTeX |
 | `fonts/` | Font files (`.ttf`, `.otf`) |
 | `.claude/skills/` | Claude Code skills for Manim, Motion Canvas and Remotion |
 
 ## Installation
 
-Manim needs the Cairo and Pango system libraries. See the
-[installation guide](https://docs.manim.community/en/stable/installation.html).
+On Ubuntu or Debian, this installs Manim, its system libraries and LaTeX:
 
 ```bash
-pip install -r requirements.txt
+./commands/setup.sh
 ```
+
+Check the installation:
+
+```bash
+./commands/test.sh
+```
+
+For other systems, see the
+[installation guide](https://docs.manim.community/en/stable/installation.html).
 
 ## New project
 

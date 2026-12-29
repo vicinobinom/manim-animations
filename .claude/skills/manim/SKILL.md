@@ -30,7 +30,7 @@ is the version 3Blue1Brown uses. Do not copy ManimGL code without porting it.
 
 ## Example
 
-`MathTex` requires a LaTeX installation; `Text` does not.
+`MathTex` requires LaTeX, which `./commands/setup.sh` installs; `Text` does not.
 
 ```python
 from manim import BLUE, YELLOW, Axes, Create, Dot, Scene, ValueTracker, always_redraw

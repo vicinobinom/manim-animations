@@ -43,3 +43,14 @@
 
 - When creating animations with Manim, take the 3Blue1Brown channel as the
   model.
+
+## Cloud environment
+
+- Animations are always made in this environment, so it must always be ready to
+  render with Manim and LaTeX.
+- At the start of animation work, run `./commands/test.sh`. If it fails, run
+  `./commands/setup.sh` and test again.
+- The cloud environment's setup script must run `commands/setup.sh`. If it is
+  missing, propose restoring it.
+- When a new dependency is needed, add it to `requirements.txt` or
+  `commands/setup.sh`, run the tests and commit the change.
