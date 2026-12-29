@@ -45,7 +45,6 @@ cp -r projects/_template projects/project-name
 | Project | Description |
 | --- | --- |
 | [`_template`](projects/_template) | Starting point for new projects |
-| [`binomial-theorem`](projects/binomial-theorem) | The binomial theorem written on screen |
 
 ## Third-party content
 

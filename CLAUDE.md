@@ -43,6 +43,9 @@
 
 - When creating animations with Manim, take the 3Blue1Brown channel as the
   model.
+- Deliver videos in high quality: render with `h` (1080p, 60 fps) or `k` (4K).
+  Never deliver a video rendered with `l` or `m`; those are only for automated
+  tests and draft checks.
 
 ## Cloud environment
 

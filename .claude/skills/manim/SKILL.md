@@ -15,7 +15,8 @@ is the version 3Blue1Brown uses. Do not copy ManimGL code without porting it.
 
 1. Copy `projects/_template` to `projects/<name>`.
 2. Write the scenes in `projects/<name>/scene.py`. Put shared code in `common/`.
-3. Render with `./commands/render.sh <name>` (480p). Use `h` only for final output.
+3. Render with `./commands/render.sh <name>` (1080p). Deliver only `h` or `k`;
+   `l` is for quick drafts.
 4. Extract frames and inspect them before reporting that a scene works.
 
 ## Style (3Blue1Brown as the model)

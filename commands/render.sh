@@ -4,7 +4,7 @@ set -euo pipefail
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
 project="${1:?Usage: $0 <project> [l|m|h|k]}"
-quality="${2:-l}"
+quality="${2:-h}"
 
 cd "$root"
 PYTHONPATH="$root${PYTHONPATH:+:$PYTHONPATH}" \
