@@ -39,11 +39,6 @@
 - Use the classical approach by default.
 - Use analytical and axiomatic methods only when the user asks.
 
-## Languages
-
-- Questions about etymology, languages in general, and how mathematics and
-  physics are written in different languages may also come up.
-
 ## Animations
 
 - When creating animations with Manim, take the 3Blue1Brown channel as the
