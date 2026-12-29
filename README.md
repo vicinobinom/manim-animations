@@ -1,42 +1,42 @@
 # manim-animations
 
-Animações feitas com [Manim Community](https://www.manim.community/).
+Animations made with [Manim Community](https://www.manim.community/).
 
-## Estrutura
+## Structure
 
-| Pasta | O que vai nela |
+| Folder | Contents |
 | --- | --- |
-| `projetos/` | Uma pasta por animação |
-| `comum/` | Código e estilos usados por mais de um projeto |
-| `comandos/` | Scripts e guia de renderização |
-| `fontes/` | Fontes tipográficas (`.ttf`, `.otf`) |
+| `projects/` | One folder per animation |
+| `common/` | Code and styles shared by more than one project |
+| `commands/` | Scripts and rendering guide |
+| `fonts/` | Font files (`.ttf`, `.otf`) |
 
-## Instalação
+## Installation
 
-O Manim precisa das bibliotecas Cairo e Pango no sistema. Veja o
-[guia de instalação](https://docs.manim.community/en/stable/installation.html).
+Manim needs the Cairo and Pango system libraries. See the
+[installation guide](https://docs.manim.community/en/stable/installation.html).
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Novo projeto
+## New project
 
 ```bash
-cp -r projetos/_modelo projetos/nome-do-projeto
+cp -r projects/_template projects/project-name
 ```
 
 ```bash
-./comandos/renderizar.sh nome-do-projeto
+./commands/render.sh project-name
 ```
 
-## Projetos
+## Projects
 
-| Projeto | Descrição |
+| Project | Description |
 | --- | --- |
-| [`_modelo`](projetos/_modelo) | Ponto de partida para novos projetos |
+| [`_template`](projects/_template) | Starting point for new projects |
 
-## Antes de subir arquivos
+## Before pushing files
 
-O repositório é público. Não inclua senhas, chaves, material de clientes nem
-fontes cuja licença não permita redistribuição.
+This repository is public. Do not include passwords, keys, client material or
+fonts whose license does not allow redistribution.

@@ -1,4 +1,4 @@
-# Saída do Manim
+# Manim output
 media/
 
 # Python
@@ -6,11 +6,11 @@ __pycache__/
 *.pyc
 .venv/
 
-# Sistema e editores
+# System and editors
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
 
-# Segredos
+# Secrets
 .env
