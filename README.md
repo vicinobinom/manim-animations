@@ -11,7 +11,7 @@ Animations made with [Manim Community](https://www.manim.community/).
 | `commands/` | Scripts and rendering guide |
 | `tests/` | Scenes that check Manim and LaTeX |
 | `fonts/` | Font files (`.ttf`, `.otf`) |
-| `.claude/skills/` | Claude Code skills for Manim and Remotion |
+| `.claude/skills/` | Claude Code skills for Manim, Motion Canvas and Remotion |
 
 ## Naming
 
