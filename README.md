@@ -13,6 +13,20 @@ Animations made with [Manim Community](https://www.manim.community/).
 | `fonts/` | Font files (`.ttf`, `.otf`) |
 | `.claude/skills/` | Claude Code skills for Manim, Motion Canvas and Remotion |
 
+## Naming
+
+Files, folders and projects are named in kebab-case: lowercase letters and
+digits, words separated by hyphens, such as `binomial-theorem`.
+`./commands/test.sh` fails on any other name.
+
+Exceptions:
+
+- `README.md`, `CLAUDE.md`, `SKILL.md` and `__init__.py`.
+- Imported Python modules and packages use snake_case, because a hyphen is not
+  valid in an import statement.
+- Python identifiers follow [PEP 8](https://peps.python.org/pep-0008/).
+- `.claude/skills/remotion-best-practices/` keeps its original names.
+
 ## Installation
 
 On Ubuntu or Debian, this installs Manim, its system libraries and LaTeX:
@@ -33,7 +47,7 @@ For other systems, see the
 ## New project
 
 ```bash
-cp -r projects/_template projects/project-name
+cp -r projects/template projects/project-name
 ```
 
 ```bash
@@ -44,7 +58,7 @@ cp -r projects/_template projects/project-name
 
 | Project | Description |
 | --- | --- |
-| [`_template`](projects/_template) | Starting point for new projects |
+| [`template`](projects/template) | Starting point for new projects |
 
 ## Third-party content
 

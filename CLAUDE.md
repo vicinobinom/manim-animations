@@ -2,6 +2,16 @@
 
 - Write all repository content in English: file and folder names, code,
   comments, documentation and commit messages.
+- Name every file, folder and project in kebab-case: lowercase letters and
+  digits, words separated by hyphens (`binomial-theorem`).
+  `./commands/test.sh` fails on any other name.
+- Exceptions, where a tool or language requires another form:
+  - Conventional names: `README.md`, `CLAUDE.md`, `SKILL.md`, `__init__.py`.
+  - Python modules and packages that are imported (such as those in `common/`)
+    use snake_case, because a hyphen is not valid in an import statement.
+  - Python identifiers follow PEP 8 (`snake_case`, `PascalCase` for classes).
+  - Third-party content (`.claude/skills/remotion-best-practices/`) keeps its
+    original names.
 - Talk to the user in Portuguese.
 
 # Instructions for this environment
