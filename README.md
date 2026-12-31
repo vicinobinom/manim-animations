@@ -63,7 +63,9 @@ cp -r projects/template projects/project-name
 ## Third-party content
 
 `.claude/skills/remotion-best-practices/` is copied from
-[remotion-dev/skills](https://github.com/remotion-dev/skills) (commit `f5a5c35`).
+[remotion-dev/remotion](https://github.com/remotion-dev/remotion)
+(`packages/skills`, commit `44da443`), with nested `SKILL.md` files renamed to
+`REFERENCE.md`.
 Remotion has its own [license](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md):
 larger companies need a paid license.
 
