@@ -13,7 +13,7 @@ is the version 3Blue1Brown uses. Do not copy ManimGL code without porting it.
 
 ## Workflow
 
-1. Copy `projects/_template` to `projects/<name>`.
+1. Copy `projects/template` to `projects/<name>`.
 2. Write the scenes in `projects/<name>/scene.py`. Put shared code in `common/`.
 3. Render with `./commands/render.sh <name>` (1080p). Deliver only `h` or `k`;
    `l` is for quick drafts.
